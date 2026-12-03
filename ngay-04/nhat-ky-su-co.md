@@ -1,6 +1,6 @@
-# Nhật ký sự cố chất lượng dữ liệu · Nhóm …
+# Nhật ký sự cố chất lượng dữ liệu · VuTrongThang (cá nhân)
 
-> Mỗi sự cố một mục, đánh mã DQ-1, DQ-2… theo thứ tự. Lab 4 cần ít nhất một mục cho lỗi nặng nhất của tuần 48.
+> Mỗi sự cố một mục, đánh mã theo thứ tự (DQ-1, DQ-2, v.v.). Lab 4 cần ít nhất một mục cho lỗi nặng nhất của tuần 48.
 > Skill 3 nháp, nhóm duyệt. Mỗi lần "vì sao" dẫn một dữ kiện trong danh sách, ví dụ "(D2)". Thiếu dữ kiện thì dừng và ghi **Cần hỏi thêm:**, không bịa.
 > Nhánh xương cá chọn một trong: con người, quy trình, hệ thống, dữ liệu đầu vào, đo lường, môi trường.
 > Owner là chức danh nghiệp vụ trong `references/owners.md`, không phải Data Engineering hay IT.

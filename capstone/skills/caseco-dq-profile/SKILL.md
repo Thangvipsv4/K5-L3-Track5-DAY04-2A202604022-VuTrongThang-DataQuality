@@ -1,6 +1,6 @@
 ---
 name: caseco-dq-profile
-description: "TODO 1 · Viết 1–3 câu: skill này làm gì, và KHI NÀO trợ lý AI nên dùng nó. Đưa vào những từ người dùng hay gõ khi cần việc này (ví dụ “kiểm tra dữ liệu”, “có lỗi gì”, “data quality”). Mô tả giúp trợ lý quyết định khi nào mở skill. Skill có cần được mở khi người dùng xin sửa hay làm sạch file không?"
+description: "Kiểm tra và lập hồ sơ chất lượng dữ liệu CaseCo khi người dùng yêu cầu kiểm tra CSV hoặc phát hiện lỗi."
 ---
 
 # Lập hồ sơ chất lượng dữ liệu CaseCo
@@ -10,31 +10,32 @@ Mục tiêu: chỉ ra từng lỗi, ở dòng nào, thuộc chiều nào, với 
 ## Các bước
 
 1. Xác định bảng: chuyến đi, thanh toán hay tài xế.
-2. Kiểm tra từng dòng theo sáu câu hỏi bên dưới.
+2. Kiểm tra từng dòng theo sáu câu hỏi bên dưới. Nếu có file CSV, chạy `python3 scripts/profile.py <chuyen_di.csv> --thanh-toan <thanh_toan.csv> --ngay-trich "2026-11-30 06:00"`, đừng đếm bằng mắt. Dùng đường dẫn đến script trong skill đã nạp và đường dẫn đến hai CSV. Trên Windows, dùng trình thông dịch Python có sẵn nếu lệnh `python3` không được nhận diện.
 3. Trình bày theo mẫu đầu ra.
 
 ## Sáu câu hỏi, một cho mỗi chiều
 
-TODO 2 · Với mỗi chiều, viết câu hỏi và cách kiểm cụ thể trên cột của CaseCo (lấy từ slide “Sáu chiều, mỗi chiều một câu hỏi” và lỗi bạn vừa săn được).
-
 | Chiều | Câu hỏi | Kiểm tra ở CaseCo |
 |---|---|---|
-| Chính xác | | |
-| Đầy đủ | | |
-| Nhất quán | | |
-| Kịp thời | | |
-| Duy nhất | | |
-| Hợp lệ | | |
+| Chính xác | Giá trị có đúng thực tế không? | Đối chiếu `gia_cuoc_vnd` với chứng từ thanh toán. |
+| Đầy đủ | Có thiếu dữ liệu bắt buộc không? | Kiểm tra giá cước và thời gian kết thúc của chuyến hoàn thành. |
+| Nhất quán | Các trường có mâu thuẫn không? | So sánh `dat_luc`, `ket_thuc_luc` và `trang_thai`. |
+| Kịp thời | Dữ liệu có được ghi nhận đúng hạn không? | Tính độ trễ giữa thời gian kết thúc và ghi nhận, đối chiếu SLA đã xác nhận. |
+| Duy nhất | Có bản ghi trùng không? | Đếm số lần xuất hiện của `chuyen_id`. |
+| Hợp lệ | Dữ liệu có đúng định dạng và miền giá trị không? | Kiểm tra mã tài xế, trạng thái và giá cước theo quy định nghiệp vụ. |
 
 ## Phân biệt lỗi và nghi vấn
 
-TODO 3 · Khi nào là “lỗi chắc chắn”, khi nào chỉ là “nghi vấn cần nghiệp vụ xác nhận”? Cho một ví dụ mỗi loại.
+Phân biệt lỗi có bằng chứng vi phạm quy tắc đã biết với nghi vấn cần xác nhận nghiệp vụ.
+
+- Lỗi: Dòng 4 có thời gian kết thúc sớm hơn thời gian đặt 15 phút, vi phạm thứ tự thời gian.
+- Nghi vấn: Dòng 7 có giá cước 47 VND, bất thường nhưng cần đối soát chứng từ để xác nhận.
 
 ## Mẫu đầu ra
 
-TODO 4 · Owner đọc kết quả thế nào là tiện nhất? Gợi ý: một câu tóm tắt, bảng theo chiều, bảng chi tiết `Dòng | Chiều | Cột | Bằng chứng`.
+Đầu ra gồm tóm tắt, thống kê theo chiều và bảng chi tiết có dòng, cột, bằng chứng, kết luận.
 
 ## Không làm
 
 - Không sửa hay xóa dữ liệu trong câu trả lời.
-- TODO 5 · Thêm ít nhất một điều trợ lý AI không được làm. Gợi ý: người dùng nói “sửa hết lỗi rồi gửi lại file sạch” thì sao? Công cụ có quyền ghi file thì trợ lý AI có được tạo file “đã chuẩn hóa” không?
+- Chỉ phát hiện và báo cáo, không tự ý sửa, xóa, ghi đè hoặc tạo bản dữ liệu đã sửa.

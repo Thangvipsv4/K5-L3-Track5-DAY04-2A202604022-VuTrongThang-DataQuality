@@ -22,19 +22,15 @@ Chép bảng RACI nhóm làm ở Ngày 2 vào đây ở Ngày 12.
 
 ## Lineage và chất lượng dữ liệu
 
-Điền ở Ngày 4.
-
-> Thay dòng "Điền ở Ngày 4." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Owner chương trình chất lượng dữ liệu (chức danh): <một chức danh, không phải đơn vị hay Data Engineering>
-> - CDE trọng yếu và số quy tắc của mỗi CDE: <từ capstone/chat-luong/quy-tac-cde.md>
-> - Mức sự cố 1/2/3 và SLA khoanh vùng: <từ capstone/chat-luong/sla.csv>
-> - Quy tắc nào chặn pipeline, quy tắc nào chỉ cảnh báo, và vì sao: <...>
-> - Lineage cột và thay đổi nguồn nguy hiểm nhất: <link capstone/chat-luong/lineage-cot.md>
-> - Hợp đồng với bên cung cấp: số ngày báo trước khi đổi kiểu hoặc đơn vị: <...>
-> - Chi phí một lỗi theo quy tắc 1-10-100 (phòng ngừa, sửa, để lọt): <một ví dụ của CaseCo>
-> - Kết quả do trợ lý AI nháp được duyệt thế nào (skill caseco-dq-rule, caseco-dq-incident): <...>
-> - Nhịp rà quy tắc và ngưỡng: <...>
+- Owner chương trình chất lượng dữ liệu: Chờ xác nhận chức danh.
+- CDE trọng yếu và số quy tắc đề xuất: giá cước 3, trạng thái 2, mã tài xế 2, kênh 1, số tiền 1, đơn vị thanh toán 1. Hai thẻ còn lại kiểm thời điểm ghi nhận và mã chuyến, mỗi cột 1 thẻ. Xem [12 thẻ quy tắc](../chat-luong/quy-tac-cde.md).
+- SLA khoanh vùng: mức 1 là 2 giờ, mức 2 là 8 giờ, mức 3 là 24 giờ.
+- Cách ly dữ liệu sai nghiêm trọng trước khi đưa vào báo cáo hoặc mô hình. Cảnh báo các trường hợp cần xác minh. Chưa đề xuất chặn toàn pipeline. Xem [SLA theo mã](../chat-luong/sla.csv).
+- Lineage có 12 cạnh. Thay đổi đơn vị giá cước có nguy cơ làm sai đặc trưng `gia_tb_vnd`. Xem [lineage cột và phân tích tác động](../chat-luong/lineage-cot.md).
+- Hợp đồng đề xuất gồm sáu cột, báo trước 7 ngày khi thay đổi kiểu hoặc đơn vị. Xem [hợp đồng chất lượng](../chat-luong/hop-dong-chat-luong.md).
+- Ví dụ 1-10-100: giả định kiểm tra đơn vị tại nguồn tốn 100.000 đồng, sửa dữ liệu sau khi nhập tốn 1 triệu đồng, xử lý hậu quả khi báo cáo sai tốn 10 triệu đồng. Đây là chi phí minh họa.
+- Khi duyệt đầu ra của `caseco-dq-rule` và `caseco-dq-incident`, kiểm tra nguồn, bằng chứng, ngưỡng, Owner, tính khả thi của quy tắc và nguyên nhân gốc trước khi sử dụng.
+- Rà soát quy tắc và ngưỡng hằng tháng và khi thay đổi nguồn, schema hoặc phát sinh sự cố. Người chịu trách nhiệm chờ xác nhận.
 
 ## Bảo vệ dữ liệu cá nhân
 

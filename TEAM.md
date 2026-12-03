@@ -1,8 +1,8 @@
 # TEAM · Track 5 · Day 04
 
-- **Tên nhóm**
-- **Lớp**
-- **Nhóm red-team của chúng tôi trong Lab 4 (nhóm bên cạnh)**
+- **Tên nhóm**: VuTrongThang ( Cá nhân )
+- **Lớp**: L3-Track 5
+- **Nhóm red-team của chúng tôi trong Lab 4 (nhóm bên cạnh)**: Chờ giảng viên xác nhận
 
 ## Thành viên
 
@@ -10,8 +10,7 @@
 
 | STT | Tên GitHub | Họ và tên (bản riêng) | MSSV (bản riêng) | Phần việc trước Ngày 5 |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | Thangvipsv4 | | | Thẻ quy tắc CDE và SQL, SLA, lineage cấp cột và phân tích tác động, hợp đồng chất lượng, Charter và đánh giá mức trưởng thành. |
 
 ## Vai trong ba chu trình và Lab 4
 
@@ -19,16 +18,16 @@ Vai đổi sau mỗi chu trình: **Người gõ** (gõ SKILL.md và nạp bản 
 
 | Phần | Người gõ | Người đọc slide | Người thử |
 |---|---|---|---|
-| Chu trình 1 · skill hồ sơ | | | |
-| Chu trình 2 · skill quy tắc | | | |
-| Chu trình 3 · skill sự cố | | | |
-| Lab 4 · skill-off | | | |
+| Chu trình 1 · skill hồ sơ | Thangvipsv4 | Thangvipsv4 | Thangvipsv4 |
+| Chu trình 2 · skill quy tắc | Thangvipsv4 | Thangvipsv4 | Thangvipsv4 |
+| Chu trình 3 · skill sự cố | Thangvipsv4 | Thangvipsv4 | Thangvipsv4 |
+| Lab 4 · skill-off | Thangvipsv4 | Thangvipsv4 | Thangvipsv4 |
 
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được. Bài viết cá nhân nộp riêng trên LMS.
 
-### @ten-github
+### @Thangvipsv4
 
 - **Phần tôi đã đóng góp**
 - **Điều tôi học được**

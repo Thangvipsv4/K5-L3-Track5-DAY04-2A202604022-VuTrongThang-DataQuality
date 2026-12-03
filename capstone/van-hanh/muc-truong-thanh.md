@@ -8,7 +8,7 @@
 | Cơ quan và quyết định | … | … | … |
 | Chính sách và tiêu chuẩn | … | … | … |
 | Metadata và glossary | … | … | … |
-| Chất lượng dữ liệu | … | … | … |
+| Chất lượng dữ liệu | 1 | [Thẻ quy tắc đề xuất](../chat-luong/quy-tac-cde.md) cho thấy đã có bản nháp. Owner chờ xác nhận và chưa có SQL thực thi, nên chưa đủ điều kiện mức 2. | Hoàn thiện Owner, triển khai SQL và SLA, xác minh hiệu quả kiểm soát bằng bằng chứng thực tế. |
 | Bảo vệ dữ liệu cá nhân | … | … | … |
 
 Chiều nhóm muốn nâng trước khi hết khóa, và vì sao: …
