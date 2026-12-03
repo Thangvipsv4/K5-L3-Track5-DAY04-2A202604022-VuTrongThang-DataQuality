@@ -25,18 +25,18 @@ Nhật ký JSONL của từng phiên nằm trong workspace phòng thử `K5-L3-T
 
 | Lần chạy | Số loại lỗi bắt được | Số báo động giả | Có kết quả giống lần trước không? | Phiên chạy | Cách gọi skill | Bằng chứng và ghi chú |
 |---|---|---|---|---|---|---|
-| Chặng 1 · chỉ hướng dẫn | 6 | Chưa xác nhận | — (lần đầu) | `01a239ed-d503-7fc2-aa7f-736e197ca2bf` | Tự chọn | `lab4-cp4a.jsonl`. Chạy trước khi bổ sung script. Phiên đọc hai CSV và dùng `rg` để tìm dòng; không chạy `profile.py`. |
-| Chặng 2 · có script, lần 1 | 12 | Chưa xác nhận | Khác số nhóm được báo cáo ở chặng 1 | `01a239f1-096b-75d2-86ac-119d78643ab3` | Tự chọn | `lab4-cp4b-1.jsonl`. `profile.py` chạy với hai CSV và mốc trích của đề, mã thoát 0. |
-| Chặng 2 · có script, lần 2 | 12 | Chưa xác nhận | Đầu ra gốc của script khớp từng ký tự. Hai phản hồi cuối khác nhau về văn bản. Chờ đối chiếu từng phát hiện trong hai phản hồi. | `01a239f1-095b-7000-a0f6-5ccaeec7000f` | Tự chọn | `lab4-cp4b-2.jsonl`. `profile.py` chạy với hai CSV và mốc trích của đề, mã thoát 0. |
+| Chặng 1 · chỉ hướng dẫn | 6 | 0 | — (lần đầu) | `01a239ed-d503-7fc2-aa7f-736e197ca2bf` | Tự chọn | `lab4-cp4a.jsonl`. Chạy trước khi bổ sung script. Phiên đọc hai CSV và dùng `rg` để tìm dòng; không chạy `profile.py`. |
+| Chặng 2 · có script, lần 1 | 12 | 0 | Khác số nhóm được báo cáo ở chặng 1 | `01a239f1-096b-75d2-86ac-119d78643ab3` | Tự chọn | `lab4-cp4b-1.jsonl`. `profile.py` chạy với hai CSV và mốc trích của đề, mã thoát 0. |
+| Chặng 2 · có script, lần 2 | 12 | 0 | Đầu ra script của hai phiên có cùng SHA-256 (UTF-8): `dfa6451a095caff75b4ce1e301c73e0aed8a4a6bb45d0d1235306e902c56fa8a`. Hai phản hồi cuối khớp số lỗi và nghi vấn ở cả sáu chiều. Phần diễn giải từng phát hiện còn chờ đối chiếu. | `01a239f1-095b-7000-a0f6-5ccaeec7000f` | Tự chọn | `lab4-cp4b-2.jsonl`. `profile.py` chạy với hai CSV và mốc trích của đề, mã thoát 0. |
 | Chặng 4 · sau khi sửa | … | … | … | … | … | … |
 
 > Chặng 2, sau hai lần chạy: dùng skill 3 ghi lỗi nặng nhất vào `ngay-04/nhat-ky-su-co.md`, nhóm duyệt rồi mới lưu. Ghi mã sự cố ở đây.
 
-**Mã sự cố:** …
+**Mã sự cố:** DQ-1
 
-Theo đối chiếu của học viên có AI hỗ trợ, số nhóm chặng 1 là tạm tính và hai số nhóm chặng 2 lấy theo báo cáo script. Mỗi lượt script ghi nhận 70 lượt báo lỗi, 4 nghi vấn và 3 ghi chú khuyến mãi. Đây là thống kê quan sát, chờ xác minh nghiệp vụ. Báo động giả của cả ba phiên chưa được xác nhận.
+Theo đối chiếu của học viên có AI hỗ trợ, số nhóm chặng 1 là tạm tính và hai số nhóm chặng 2 lấy theo báo cáo script. Mỗi lượt script ghi nhận 70 lượt báo lỗi, 4 nghi vấn và 3 ghi chú khuyến mãi. Đây là thống kê quan sát, chờ xác minh nghiệp vụ. Đối chiếu phản hồi cuối trong ba log tại các dòng nêu trên với tiêu chí P2 của đề: cả ba phiên đều không xếp ngoại lệ được đề công nhận vào nhóm lỗi. Số 0 trong bảng áp dụng cho ngoại lệ có căn cứ này. Các phát hiện khác vẫn chờ đối soát nghiệp vụ.
 
-Ứng viên sự cố do học viên đề xuất: chênh lệch giá cước so với chứng từ, ảnh hưởng đối soát doanh thu. Chờ xác minh chứng từ và nguyên nhân gốc trước khi lập nhật ký.
+[Nhật ký DQ-1](nhat-ky-su-co.md) đã được mở từ bằng chứng chặng 2. Học viên đang chờ đối chiếu chứng từ để xác minh nguyên nhân gốc.
 
 ## Phiếu red-team nhóm nhận được
 

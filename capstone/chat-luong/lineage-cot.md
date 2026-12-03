@@ -33,7 +33,7 @@
 
 **Thay đổi:** Tình huống học viên đề xuất phân tích: giá cước của đối tác HK02 được ghi theo nghìn đồng thay vì VND. Chờ xác minh với chứng từ.
 **Cột hạ nguồn bị ảnh hưởng:** `chuyen_di.gia_cuoc_vnd` → `dac_trung_tai_xe.gia_tb_vnd`.
-**Báo cho:** Đề xuất báo Data Engineering và Data Science. Chức danh Owner nghiệp vụ chờ xác nhận.
+**Báo cho:** Đề xuất báo Data Engineering và Data Science. Owner nghiệp vụ của giá cước là Trưởng khối Vận hành. Khi R07 trượt, báo Trưởng khối Vận hành và Giám đốc Tài chính.
 **Chặn, cảnh báo hay cách ly:** Đề xuất cách ly bản ghi vi phạm và đối chiếu chứng từ trước khi tính đặc trưng.
 **Vì sao:** Nếu giá cước ghi theo nghìn đồng được tính như VND, giá cước trung bình của tài xế có thể thấp hơn thực tế.
 
@@ -43,4 +43,4 @@
 
 **Đặc trưng nào bị lỗi tuần 48 làm sai, và sai theo hướng nào:** Theo tình huống đề xuất, `gia_tb_vnd` có thể thấp hơn thực tế. Kết luận về dữ liệu tuần 48 chờ đối chiếu chứng từ.
 **Lệch giữa lúc huấn luyện và lúc chạy:** Có thể xảy ra nếu dữ liệu huấn luyện và dữ liệu phục vụ mô hình dùng cách quy đổi đơn vị khác nhau.
-**Quy tắc nào của nhóm nên chạy trước bước 4:** Đề xuất DQ-R07, sau khi xác nhận nguồn đối chiếu và triển khai SQL.
+**Quy tắc nào của nhóm nên chạy trước bước 4:** Đề xuất DQ-R07. SQL đã chạy được và kiểm tra tính nhất quán giữa hai bảng. Việc tích hợp trước bước 4 vẫn là đề xuất.

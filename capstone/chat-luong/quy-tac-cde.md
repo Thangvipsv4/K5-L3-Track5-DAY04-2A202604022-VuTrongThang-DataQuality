@@ -19,8 +19,8 @@
 | CDE và phạm vi | `chuyen_di.gia_cuoc_vnd` · Chuyến hoàn thành thiếu giá cước. Tính theo ngày kết thúc. |
 | Ngưỡng | Đề xuất 0 dòng vi phạm/ngày |
 | Đo bằng | Đếm số dòng vi phạm hằng ngày. Giờ chạy chờ xác nhận. |
-| Owner | Chờ xác nhận |
-| Khi trượt | Mở sự cố mức 2. SLA khoanh vùng 8 giờ. Người nhận thông báo chờ xác nhận. |
+| Owner | Trưởng khối Vận hành |
+| Khi trượt | Mở sự cố mức 2. SLA khoanh vùng 8 giờ. Báo Trưởng khối Vận hành và Giám đốc Tài chính. |
 | Phục vụ quyết định | Kiểm soát giá cước |
 
 **Nguồn:** Codex hỗ trợ; học viên chọn chiều, phạm vi, ngưỡng đề xuất và mức sự cố.
@@ -34,8 +34,8 @@
 | CDE và phạm vi | `chuyen_di.gia_cuoc_vnd` · Chuyến hoàn thành có giá cước âm. |
 | Ngưỡng | Đề xuất 0 dòng vi phạm/ngày |
 | Đo bằng | Đếm số dòng vi phạm hằng ngày. Giờ chạy chờ xác nhận. |
-| Owner | Chờ xác nhận |
-| Khi trượt | Mở sự cố mức 2. SLA khoanh vùng 8 giờ. Người nhận thông báo chờ xác nhận. |
+| Owner | Trưởng khối Vận hành |
+| Khi trượt | Mở sự cố mức 2. SLA khoanh vùng 8 giờ. Báo Trưởng khối Vận hành và Giám đốc Tài chính. |
 | Phục vụ quyết định | Kiểm soát giá cước |
 
 **Nguồn:** Codex hỗ trợ; học viên chọn chiều, phạm vi, ngưỡng đề xuất và mức sự cố.
@@ -49,8 +49,8 @@
 | CDE và phạm vi | `chuyen_di.trang_thai` · Toàn bộ chuyến. Danh mục đề xuất: `hoan_thanh`, `huy`. Chờ xác nhận danh mục đầy đủ. |
 | Ngưỡng | Đề xuất 0 dòng vi phạm/ngày |
 | Đo bằng | Đếm số dòng vi phạm hằng ngày. Giờ chạy chờ xác nhận. |
-| Owner | Chờ xác nhận |
-| Khi trượt | Mở sự cố mức 2. SLA khoanh vùng 8 giờ. Người nhận thông báo chờ xác nhận. |
+| Owner | Trưởng khối Vận hành |
+| Khi trượt | Mở sự cố mức 2. SLA khoanh vùng 8 giờ. Báo Steward dữ liệu chuyến đi và Trưởng Data Engineering. |
 | Phục vụ quyết định | Thống kê chuyến đi |
 
 **Nguồn:** Codex hỗ trợ; học viên chọn chiều, phạm vi, ngưỡng đề xuất và mức sự cố.
@@ -64,8 +64,8 @@
 | CDE và phạm vi | `chuyen_di.trang_thai` · Chuyến hoàn thành có thời gian kết thúc trước thời gian đặt |
 | Ngưỡng | Đề xuất 0 dòng vi phạm/ngày |
 | Đo bằng | Đếm số dòng vi phạm hằng ngày. Giờ chạy chờ xác nhận. |
-| Owner | Chờ xác nhận |
-| Khi trượt | Mở sự cố mức 2. SLA khoanh vùng 8 giờ. Người nhận thông báo chờ xác nhận. |
+| Owner | Trưởng khối Vận hành |
+| Khi trượt | Mở sự cố mức 2. SLA khoanh vùng 8 giờ. Báo Steward dữ liệu chuyến đi và Trưởng Data Engineering. |
 | Phục vụ quyết định | Thống kê chuyến đi |
 
 **Nguồn:** Codex hỗ trợ; học viên chọn chiều, phạm vi, ngưỡng đề xuất và mức sự cố.
@@ -79,8 +79,8 @@
 | CDE và phạm vi | `chuyen_di.tai_xe_id` · Chuyến hoàn thành thiếu mã tài xế. Tính theo ngày kết thúc. |
 | Ngưỡng | Đề xuất 0 dòng vi phạm/ngày |
 | Đo bằng | Đếm số dòng vi phạm hằng ngày. Giờ chạy chờ xác nhận. |
-| Owner | Chờ xác nhận |
-| Khi trượt | Mở sự cố mức 1. SLA khoanh vùng 2 giờ. Người nhận thông báo chờ xác nhận. |
+| Owner | Trưởng khối Vận hành |
+| Khi trượt | Mở sự cố mức 1. SLA khoanh vùng 2 giờ. Báo Steward dữ liệu chuyến đi và nhóm Data Science. |
 | Phục vụ quyết định | Tổng hợp và đánh giá tài xế |
 
 **Nguồn:** Codex hỗ trợ; học viên chọn chiều, phạm vi, ngưỡng đề xuất và mức sự cố.
@@ -94,8 +94,8 @@
 | CDE và phạm vi | `chuyen_di.tai_xe_id` · Chuyến hoàn thành có mã tài xế khác NULL, không rỗng và không khớp mẫu đề xuất TX + 4 chữ số. Đặc tả chính thức chờ xác nhận. |
 | Ngưỡng | Đề xuất 0 dòng vi phạm/ngày |
 | Đo bằng | Đếm số dòng vi phạm hằng ngày. Giờ chạy chờ xác nhận. |
-| Owner | Chờ xác nhận |
-| Khi trượt | Mở sự cố mức 2. SLA khoanh vùng 8 giờ. Người nhận thông báo chờ xác nhận. |
+| Owner | Trưởng khối Vận hành |
+| Khi trượt | Mở sự cố mức 2. SLA khoanh vùng 8 giờ. Báo Steward dữ liệu chuyến đi và nhóm Data Science. |
 | Phục vụ quyết định | Tổng hợp và đánh giá tài xế |
 
 **Nguồn:** Codex hỗ trợ; học viên chọn chiều, phạm vi, ngưỡng đề xuất và mức sự cố.
@@ -105,12 +105,12 @@
 
 | Trường | Giá trị |
 |---|---|
-| Chiều | Chờ xác nhận |
-| CDE và phạm vi | `chuyen_di.gia_cuoc_vnd` · Dùng INNER JOIN theo `chuyen_id` để đối chiếu chuyến với thanh toán `thanh_cong` có đơn vị `VND` hoặc `nghin_VND`. Cộng thanh toán sau khi nhân 1000 với đơn vị `nghin_VND`. Chênh lệch khác 0 là vi phạm theo đề xuất. Chiều Chính xác chờ xác nhận nguồn chứng từ. |
+| Chiều | Nhất quán |
+| CDE và phạm vi | `chuyen_di.gia_cuoc_vnd` · Dùng INNER JOIN theo `chuyen_id` để đối chiếu chuyến với thanh toán `thanh_cong` có đơn vị `VND` hoặc `nghin_VND`. Cộng thanh toán sau khi nhân 1000 với đơn vị `nghin_VND`. Chênh lệch khác 0 là vi phạm theo đề xuất. Đối chiếu tính nhất quán giữa hai bảng. Nguồn chuẩn cho giá cước chưa được xác lập. |
 | Ngưỡng | Đề xuất 0 dòng vi phạm/ngày |
 | Đo bằng | Đếm số dòng vi phạm hằng ngày. Giờ chạy chờ xác nhận. |
-| Owner | Chờ xác nhận |
-| Khi trượt | Mở sự cố mức 2. SLA khoanh vùng 8 giờ. Người nhận thông báo chờ xác nhận. |
+| Owner | Trưởng khối Vận hành |
+| Khi trượt | Mở sự cố mức 2. SLA khoanh vùng 8 giờ. Báo Trưởng khối Vận hành và Giám đốc Tài chính. |
 | Phục vụ quyết định | Chờ xác nhận |
 
 **Nguồn:** Học viên đề xuất, Codex hỗ trợ rà soát và ghi thẻ.
@@ -124,8 +124,8 @@
 | CDE và phạm vi | `chuyen_di.ghi_nhan_luc` · Chuyến hoàn thành có đủ `ket_thuc_luc` và `ghi_nhan_luc`. Vi phạm đề xuất khi trễ quá 2 giờ giữa hai mốc. |
 | Ngưỡng | Đề xuất 0 dòng vi phạm/ngày |
 | Đo bằng | Đếm số dòng vi phạm hằng ngày. Giờ chạy chờ xác nhận. |
-| Owner | Chờ xác nhận |
-| Khi trượt | Mở sự cố mức 2. SLA khoanh vùng 8 giờ. Người nhận thông báo chờ xác nhận. |
+| Owner | Trưởng khối Vận hành |
+| Khi trượt | Mở sự cố mức 2. SLA khoanh vùng 8 giờ. Báo Steward dữ liệu chuyến đi và Trưởng Data Engineering. |
 | Phục vụ quyết định | Chờ xác nhận |
 
 **Nguồn:** Học viên đề xuất, Codex hỗ trợ rà soát và ghi thẻ.
@@ -139,8 +139,8 @@
 | CDE và phạm vi | `chuyen_di.chuyen_id` · Đếm số bản ghi dư theo `chuyen_id` trên toàn bộ tập dữ liệu. |
 | Ngưỡng | Đề xuất 0 bản ghi dư trên toàn bộ tập dữ liệu |
 | Đo bằng | Tổng số bản ghi vượt quá bản ghi đầu tiên của mỗi mã trên toàn bộ tập, tính ở mỗi lượt chạy hằng ngày. Giờ chạy chờ xác nhận. |
-| Owner | Chờ xác nhận |
-| Khi trượt | Mở sự cố mức 2. SLA khoanh vùng 8 giờ. Người nhận thông báo chờ xác nhận. |
+| Owner | Trưởng khối Vận hành |
+| Khi trượt | Mở sự cố mức 2. SLA khoanh vùng 8 giờ. Báo Steward dữ liệu chuyến đi và Trưởng Data Engineering. |
 | Phục vụ quyết định | Chờ xác nhận |
 
 **Nguồn:** Học viên đề xuất, Codex hỗ trợ rà soát và ghi thẻ.
@@ -154,8 +154,8 @@
 | CDE và phạm vi | `chuyen_di.kenh` · Danh mục kênh đề xuất: `ung_dung`, `doi_tac`, `doanh_nghiep`. Danh mục chính thức và phạm vi chờ xác nhận. |
 | Ngưỡng | Đề xuất 0 dòng vi phạm/ngày |
 | Đo bằng | Đếm số dòng vi phạm hằng ngày. Giờ chạy chờ xác nhận. |
-| Owner | Chờ xác nhận |
-| Khi trượt | Mở sự cố mức 2. SLA khoanh vùng 8 giờ. Người nhận thông báo chờ xác nhận. |
+| Owner | Trưởng khối Vận hành |
+| Khi trượt | Mở sự cố mức 2. SLA khoanh vùng 8 giờ. Báo Steward dữ liệu chuyến đi và bộ phận Marketing. |
 | Phục vụ quyết định | Chờ xác nhận |
 
 **Nguồn:** Học viên đề xuất, Codex hỗ trợ rà soát và ghi thẻ.
@@ -169,8 +169,8 @@
 | CDE và phạm vi | `thanh_toan.so_tien` · Bản kiểm thử đề xuất đếm mọi số tiền âm trong giao dịch `thanh_cong`. Ngoại lệ hoàn tiền hợp lệ chờ căn cứ nhận diện. |
 | Ngưỡng | Đề xuất 0 dòng vi phạm/ngày |
 | Đo bằng | Đếm số dòng vi phạm hằng ngày. Giờ chạy chờ xác nhận. |
-| Owner | Chờ xác nhận |
-| Khi trượt | Mở sự cố mức 2. SLA khoanh vùng 8 giờ. Người nhận thông báo chờ xác nhận. |
+| Owner | Giám đốc Tài chính |
+| Khi trượt | Mở sự cố mức 2. SLA khoanh vùng 8 giờ. Báo Chuyên viên đối soát thanh toán và Giám đốc Tài chính. |
 | Phục vụ quyết định | Chờ xác nhận |
 
 **Nguồn:** Học viên đề xuất, Codex hỗ trợ rà soát và ghi thẻ.
@@ -184,8 +184,8 @@
 | CDE và phạm vi | `thanh_toan.don_vi` · Danh mục đơn vị đề xuất: `VND`, `nghin_VND`. Danh mục chính thức và phạm vi chờ xác nhận. |
 | Ngưỡng | Đề xuất 0 dòng vi phạm/ngày |
 | Đo bằng | Đếm số dòng vi phạm hằng ngày. Giờ chạy chờ xác nhận. |
-| Owner | Chờ xác nhận |
-| Khi trượt | Mở sự cố mức 2. SLA khoanh vùng 8 giờ. Người nhận thông báo chờ xác nhận. |
+| Owner | Giám đốc Tài chính |
+| Khi trượt | Mở sự cố mức 2. SLA khoanh vùng 8 giờ. Báo Chuyên viên đối soát thanh toán và Giám đốc Tài chính. |
 | Phục vụ quyết định | Chờ xác nhận |
 
 **Nguồn:** Học viên đề xuất, Codex hỗ trợ rà soát và ghi thẻ.

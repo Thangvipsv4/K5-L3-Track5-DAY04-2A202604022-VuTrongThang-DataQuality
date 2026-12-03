@@ -29,7 +29,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @Thangvipsv4
 
-- **Phần tôi đã đóng góp**
-- **Điều tôi học được**
+- **Phần tôi đã đóng góp:** Hoàn thiện bảng phân vai, 12 quy tắc SQL, SLA, lineage và nhật ký sự cố DQ-1. Kiểm tra khả năng thực thi bằng labkit.
+
+- **Điều tôi học được:** Biết cách chuyển yêu cầu chất lượng dữ liệu thành quy tắc SQL có thể đo lường, xác định người chịu trách nhiệm và phân tích sự cố dựa trên bằng chứng thay vì suy đoán hoặc tự ý sửa dữ liệu.
 
 Fork của bài lab hiển thị công khai. Dùng tên GitHub và để trống hai cột họ tên, MSSV trong bản đẩy lên fork. Nếu lớp cần các thông tin này, điền vào bản riêng và gửi qua kênh do giảng viên chỉ định.

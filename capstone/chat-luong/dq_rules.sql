@@ -18,4 +18,105 @@
 -- SELECT COUNT(*) FROM thanh_toan WHERE chuyen_id IS NULL OR TRIM(chuyen_id) = '';
 --
 -- Viết quy tắc của nhóm từ dưới dòng này. Xóa chữ "VIẾT TIẾP" khi bắt đầu.
--- VIẾT TIẾP
+-- DQ-R01 | Đầy đủ | chuyen_di.gia_cuoc_vnd
+SELECT COUNT(*)
+FROM chuyen_di
+WHERE trang_thai = 'hoan_thanh'
+  AND gia_cuoc_vnd IS NULL;
+
+-- DQ-R02 | Hợp lệ | chuyen_di.gia_cuoc_vnd
+SELECT COUNT(*)
+FROM chuyen_di
+WHERE trang_thai = 'hoan_thanh'
+  AND gia_cuoc_vnd < 0;
+
+-- DQ-R03 | Hợp lệ | chuyen_di.trang_thai
+SELECT COUNT(*)
+FROM chuyen_di
+WHERE trang_thai IS NULL
+   OR trang_thai NOT IN ('hoan_thanh', 'huy');
+
+
+-- DQ-R04 | Nhất quán | chuyen_di.trang_thai
+SELECT COUNT(*)
+FROM chuyen_di
+WHERE trang_thai = 'hoan_thanh'
+  AND datetime(ket_thuc_luc) < datetime(dat_luc);
+
+
+-- DQ-R05 | Đầy đủ | chuyen_di.tai_xe_id
+SELECT COUNT(*)
+FROM chuyen_di
+WHERE trang_thai = 'hoan_thanh'
+  AND (tai_xe_id IS NULL OR TRIM(tai_xe_id) = '');
+
+
+-- DQ-R06 | Hợp lệ | chuyen_di.tai_xe_id
+SELECT COUNT(*)
+FROM chuyen_di
+WHERE trang_thai = 'hoan_thanh'
+  AND tai_xe_id IS NOT NULL
+  AND TRIM(tai_xe_id) <> ''
+  AND tai_xe_id NOT GLOB 'TX[0-9][0-9][0-9][0-9]';
+
+
+-- DQ-R07 | Nhất quán | chuyen_di.gia_cuoc_vnd
+WITH tong_thanh_toan AS (
+    SELECT chuyen_id,
+           SUM(CASE don_vi
+                   WHEN 'VND' THEN so_tien
+                   WHEN 'nghin_VND' THEN so_tien * 1000
+               END) AS tong_vnd
+    FROM thanh_toan
+    WHERE trang_thai = 'thanh_cong'
+      AND don_vi IN ('VND', 'nghin_VND')
+    GROUP BY chuyen_id
+)
+SELECT COUNT(*)
+FROM chuyen_di AS c
+INNER JOIN tong_thanh_toan AS t
+    ON c.chuyen_id = t.chuyen_id
+WHERE c.gia_cuoc_vnd <> t.tong_vnd;
+
+
+-- DQ-R08 | Kịp thời | chuyen_di.ghi_nhan_luc
+SELECT COUNT(*)
+FROM chuyen_di
+WHERE trang_thai = 'hoan_thanh'
+  AND ket_thuc_luc IS NOT NULL
+  AND ghi_nhan_luc IS NOT NULL
+  AND (
+      strftime('%s', ghi_nhan_luc)
+      - strftime('%s', ket_thuc_luc)
+  ) > 2 * 3600;
+
+
+-- DQ-R09 | Duy nhất | chuyen_di.chuyen_id
+WITH theo_ma AS (
+    SELECT chuyen_id, COUNT(*) AS so_ban_ghi
+    FROM chuyen_di
+    GROUP BY chuyen_id
+)
+SELECT COALESCE(SUM(so_ban_ghi - 1), 0)
+FROM theo_ma;
+
+
+-- DQ-R10 | Hợp lệ | chuyen_di.kenh
+SELECT COUNT(*)
+FROM chuyen_di
+WHERE kenh IS NULL
+   OR kenh NOT IN ('ung_dung', 'doi_tac', 'doanh_nghiep');
+
+
+-- DQ-R11 | Hợp lệ | thanh_toan.so_tien
+SELECT COUNT(*)
+FROM thanh_toan
+WHERE trang_thai = 'thanh_cong'
+  AND so_tien < 0;
+
+
+-- DQ-R12 | Hợp lệ | thanh_toan.don_vi
+SELECT COUNT(*)
+FROM thanh_toan
+WHERE don_vi IS NULL
+   OR don_vi NOT IN ('VND', 'nghin_VND');

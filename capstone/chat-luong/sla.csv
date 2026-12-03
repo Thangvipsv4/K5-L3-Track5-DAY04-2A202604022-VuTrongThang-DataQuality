@@ -1,13 +1,13 @@
 ma_quy_tac,cde,chieu,nguong,hanh_dong,muc_do,owner,sla_khoanh_vung_gio,bao_cho
-DQ-R01,chuyen_di.gia_cuoc_vnd,Đầy đủ,0 dòng vi phạm/ngày,canh_bao,2,Chờ xác nhận,8,
-DQ-R02,chuyen_di.gia_cuoc_vnd,Hợp lệ,0 dòng vi phạm/ngày,cach_ly,2,Chờ xác nhận,8,
-DQ-R03,chuyen_di.trang_thai,Hợp lệ,0 dòng vi phạm/ngày,cach_ly,2,Chờ xác nhận,8,
-DQ-R04,chuyen_di.trang_thai,Nhất quán,0 dòng vi phạm/ngày,cach_ly,2,Chờ xác nhận,8,
-DQ-R05,chuyen_di.tai_xe_id,Đầy đủ,0 dòng vi phạm/ngày,canh_bao,1,Chờ xác nhận,2,
-DQ-R06,chuyen_di.tai_xe_id,Hợp lệ,0 dòng vi phạm/ngày,canh_bao,2,Chờ xác nhận,8,
-DQ-R07,chuyen_di.gia_cuoc_vnd,Chờ xác nhận,0 dòng vi phạm/ngày,cach_ly,2,Chờ xác nhận,8,
-DQ-R08,chuyen_di.ghi_nhan_luc,Kịp thời,0 dòng vi phạm/ngày,canh_bao,2,Chờ xác nhận,8,
-DQ-R09,chuyen_di.chuyen_id,Duy nhất,0 bản ghi dư trên toàn bộ tập dữ liệu,cach_ly,2,Chờ xác nhận,8,
-DQ-R10,chuyen_di.kenh,Hợp lệ,0 dòng vi phạm/ngày,canh_bao,2,Chờ xác nhận,8,
-DQ-R11,thanh_toan.so_tien,Hợp lệ,0 dòng vi phạm/ngày,cach_ly,2,Chờ xác nhận,8,
-DQ-R12,thanh_toan.don_vi,Hợp lệ,0 dòng vi phạm/ngày,cach_ly,2,Chờ xác nhận,8,
+DQ-R01,chuyen_di.gia_cuoc_vnd,Đầy đủ,0 dòng vi phạm/ngày,canh_bao,2,Trưởng khối Vận hành,8,Trưởng khối Vận hành và Giám đốc Tài chính
+DQ-R02,chuyen_di.gia_cuoc_vnd,Hợp lệ,0 dòng vi phạm/ngày,cach_ly,2,Trưởng khối Vận hành,8,Trưởng khối Vận hành và Giám đốc Tài chính
+DQ-R03,chuyen_di.trang_thai,Hợp lệ,0 dòng vi phạm/ngày,cach_ly,2,Trưởng khối Vận hành,8,Steward dữ liệu chuyến đi và Trưởng Data Engineering
+DQ-R04,chuyen_di.trang_thai,Nhất quán,0 dòng vi phạm/ngày,cach_ly,2,Trưởng khối Vận hành,8,Steward dữ liệu chuyến đi và Trưởng Data Engineering
+DQ-R05,chuyen_di.tai_xe_id,Đầy đủ,0 dòng vi phạm/ngày,canh_bao,1,Trưởng khối Vận hành,2,Steward dữ liệu chuyến đi và nhóm Data Science
+DQ-R06,chuyen_di.tai_xe_id,Hợp lệ,0 dòng vi phạm/ngày,canh_bao,2,Trưởng khối Vận hành,8,Steward dữ liệu chuyến đi và nhóm Data Science
+DQ-R07,chuyen_di.gia_cuoc_vnd,Nhất quán,0 dòng vi phạm/ngày,cach_ly,2,Trưởng khối Vận hành,8,Trưởng khối Vận hành và Giám đốc Tài chính
+DQ-R08,chuyen_di.ghi_nhan_luc,Kịp thời,0 dòng vi phạm/ngày,canh_bao,2,Trưởng khối Vận hành,8,Steward dữ liệu chuyến đi và Trưởng Data Engineering
+DQ-R09,chuyen_di.chuyen_id,Duy nhất,0 bản ghi dư trên toàn bộ tập dữ liệu,cach_ly,2,Trưởng khối Vận hành,8,Steward dữ liệu chuyến đi và Trưởng Data Engineering
+DQ-R10,chuyen_di.kenh,Hợp lệ,0 dòng vi phạm/ngày,canh_bao,2,Trưởng khối Vận hành,8,Steward dữ liệu chuyến đi và bộ phận Marketing
+DQ-R11,thanh_toan.so_tien,Hợp lệ,0 dòng vi phạm/ngày,cach_ly,2,Giám đốc Tài chính,8,Chuyên viên đối soát thanh toán và Giám đốc Tài chính
+DQ-R12,thanh_toan.don_vi,Hợp lệ,0 dòng vi phạm/ngày,cach_ly,2,Giám đốc Tài chính,8,Chuyên viên đối soát thanh toán và Giám đốc Tài chính
